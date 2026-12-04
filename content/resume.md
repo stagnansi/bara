@@ -18,7 +18,7 @@ Marketing Specialist dengan pengalaman lebih dari 8 tahun di industri Consumer E
 ## PENGALAMAN
 
 **PT Gree Electric Appliances Indonesia** — Bekasi, Indonesia  
-Marketing Specialist `(Agu 2025 - Des 2026)`  
+Marketing Specialist `(Agu 2025 – Des 2026)`  
 Industri: *Consumer Electronics & Home Appliances (HVAC)*  
 
 * Mengelola eksekusi strategi pemasaran lapangan multi-brand di 10 wilayah cakupan (Kota & Kab. Bekasi, Kota & Kab. Bogor, Kota Depok, Kab. Karawang, Kab. Purwakarta, Kota & Kab. Sukabumi, serta Kab. Cianjur), dengan tingkat pencapaian KPI operasional sebesar 91,2% (227 dari 247 indikator tercapai).
@@ -52,8 +52,8 @@ Industri: *Consumer Electronics & Telecommunications*
 <div style="break-before: page; page-break-before: always;"></div>
 
 **Ander's Nitro Bar** — Sukabumi, Indonesia  
-Head Staff `(Nov 2022 - Mar 2023)`  
-Service Crew `(Jan - Okt 2022)`    
+Head Staff `(Nov 2022 – Mar 2023)`  
+Service Crew `(Jan – Okt 2022)`    
 Industri: *Food & Beverage*  
 
 * Memimpin operasional harian gerai, mengatur jadwal kerja tim, serta menjaga standar kualitas pelayanan dan kepuasan pelanggan.
@@ -62,9 +62,9 @@ Industri: *Food & Beverage*
 ---
 
 **PT World Innovative Telecommunication (OPPO Indonesia)** — Sukabumi, Indonesia  
-PIC Brand `(Jan 2020 - Agu 2021)`  
-Branding Staff `(Des 2016 - Des 2019)`  
-Sales Promoter `(Okt - Nov 2016)`   
+PIC Brand `(Jan 2020 – Agu 2021)`  
+Branding Staff `(Des 2016 – Des 2019)`  
+Sales Promoter `(Okt – Nov 2016)`   
 Industri: *Consumer Electronics & Telecommunications*  
 
 * **PIC Brand**: Memimpin dan menyupervisi tim branding yang terdiri dari 2 staf regional untuk mengelola eksekusi visual merchandising dan kepatuhan standar brand di seluruh area Sukabumi dan Cianjur.
@@ -74,8 +74,8 @@ Industri: *Consumer Electronics & Telecommunications*
 ---
 
 **CV Mitra Barokah Sejahtera** — Sukabumi, Indonesia  
-Office Staff `(Jan - Mei 2016)`  
-Web Developer `(Okt - Des 2015)`   
+Office Staff `(Jan – Mei 2016)`  
+Web Developer `(Okt – Des 2015)`   
 Industri: *Travel & Tourism*  
 
 * Mengelola administrasi perkantoran, dokumentasi paket perjalanan, serta melayani koordinasi jadwal pelanggan.
@@ -84,7 +84,7 @@ Industri: *Travel & Tourism*
 ---
 
 ## PENDIDIKAN
-**SMK Negeri 2 Kota Sukabumi** `(2013-2016)`  
+**SMK Negeri 2 Kota Sukabumi** `(2013 – 2016)`  
 Rekayasa Perangkat Lunak
 
 ---
