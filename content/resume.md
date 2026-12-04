@@ -49,6 +49,8 @@ Industri: *Consumer Electronics & Telecommunications*
 
 ---
 
+<div style="break-before: page; page-break-before: always;"></div>
+
 **Ander's Nitro Bar** — Sukabumi, Indonesia  
 Head Staff (Nov 2022 - Mar 2023)  
 Service Crew (Jan - Okt 2022)    
