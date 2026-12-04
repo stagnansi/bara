@@ -49,6 +49,7 @@
     -ms-user-select: none;
   }
 
+
   main content > details:first-child {
     margin-top: 1em;
   }
@@ -59,5 +60,77 @@
 
   html {
     scroll-behavior: smooth;
+  }
+
+  @media print {
+    /* 1. Atur ukuran kertas A4 dan margin cetak */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 14mm;
+    }
+
+    /* 2. Sembunyikan header (judul blog & nav), footer, dan elemen lain di luar main */
+    header,
+    footer,
+    nav {
+      display: none !important;
+    }
+
+    /* 3. Reset lebar kontainer agar memenuhi lebar kertas A4 */
+    body,
+    main {
+      max-width: 100% !important;
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: #fff !important;
+      color: #111 !important;
+      font-size: 9.5pt !important;
+      line-height: 1.38 !important;
+    }
+
+    /* 4. Rapikan tipografi & jarak antar elemen agar pas 2 halaman */
+    h1 {
+      font-size: 16pt !important;
+      margin: 0 0 2pt 0 !important;
+    }
+
+    h2 {
+      font-size: 10.5pt !important;
+      margin: 10pt 0 4pt 0 !important;
+      padding-bottom: 2pt;
+      border-bottom: 1px solid #ccc;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 5pt 0 !important;
+    }
+
+    ul {
+      margin: 2pt 0 6pt 0 !important;
+      padding-left: 14pt !important;
+    }
+
+    li {
+      margin-bottom: 2.5pt !important;
+    }
+
+    hr {
+      display: none !important; /* Sembunyikan garis <hr> bawaan karena h2 sudah diberi border-bottom */
+    }
+
+    /* 5. Hindari satu poin bullet terpotong di tengah halaman */
+    li, p {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* 6. Hitamkan link agar bersih saat dicetak, tanpa memunculkan URL panjang di sampingnya */
+    a {
+      color: #111 !important;
+      text-decoration: none !important;
+    }
   }
 </style>
