@@ -11,7 +11,7 @@ Sukabumi | `0818-711-447` | hi@bara.asia | [in/baramadhans](https://linkedin.com
 ---
 
 ## RINGKASAN
-Marketing Specialist dengan pengalaman lebih dari 8 tahun di industri Consumer Electronics, Home Appliances (HVAC), dan Telecommunications. Terbukti sukses mengelola eksekusi trade marketing, visual merchandising, manajemen inventaris material promosi (POSM/POP), serta aktivasi jaringan distribusi di 10 kota/kabupaten Jawa Barat dengan tingkat pencapaian KPI sebesar 91,2% dari 247 indikator operasional. Terampil mengoordinasikan peluncuran identitas merek baru, program display toko ritel, serta kegiatan B2B dealer & installer gathering untuk mendukung pencapaian target sell-in dan sell-out cabang.
+Marketing Specialist dengan pengalaman lebih dari 8 tahun di industri Consumer Electronics, Home Appliances (HVAC), dan Telecommunications. Terbukti sukses mengelola eksekusi trade marketing, visual merchandising, manajemen inventaris material promosi (POSM/POP), serta aktivasi jaringan distribusi di 10 kota/kabupaten Jawa Barat dengan tingkat pencapaian KPI sebesar 91,9% dari 247 indikator operasional. Terampil mengoordinasikan peluncuran identitas merek baru, program display toko ritel, serta kegiatan B2B dealer & installer gathering untuk mendukung pencapaian target sell-in dan sell-out cabang.
 
 ---
 
@@ -21,8 +21,8 @@ Marketing Specialist dengan pengalaman lebih dari 8 tahun di industri Consumer E
 Marketing Specialist `(Agu 2025–Des 2026)`  
 Industri: *Consumer Electronics & Home Appliances (HVAC)*  
 
-* Mengelola eksekusi strategi pemasaran lapangan multi-brand di 10 wilayah cakupan (Kota & Kab. Bekasi, Kota & Kab. Bogor, Kota Depok, Kab. Karawang, Kab. Purwakarta, Kota & Kab. Sukabumi, serta Kab. Cianjur), dengan tingkat pencapaian KPI operasional sebesar 91,2% (227 dari 247 indikator tercapai).
-* Mengawasi kepatuhan standar visual merchandising serta pembaruan materi POP/revisual spanduk dealer hingga 79 toko/bulan, termasuk eksekusi pemisahan identitas visual merek FLiFE® dan transisi materi promosi cabang.
+* Mengelola eksekusi strategi pemasaran lapangan multi-brand di 10 wilayah cakupan (Kota & Kab. Bekasi, Kota & Kab. Bogor, Kota Depok, Kab. Karawang, Kab. Purwakarta, Kota & Kab. Sukabumi, serta Kab. Cianjur), dengan tingkat pencapaian KPI operasional sebesar 91,9% (227 dari 247 indikator tercapai).
+* Mengawasi kepatuhan standar visual merchandising serta pembaruan materi POP/revisual spanduk dealer hingga 80+ toko, termasuk eksekusi pemisahan identitas visual merek FLiFE® dan transisi materi promosi cabang.
 * Mengoordinasikan program Mini Installer Gathering (50+ sesi sepanjang 2026), pelatihan produk internal maupun eksternal (5+ sesi/bulan), serta pelaporan mingguan ROI booth pameran guna memperkuat loyalitas mitra toko dan teknisi HVAC.
 * Memantau ketersediaan unit display prioritas, mengaudit stok material promosi cabang, serta menyusun laporan analisis penjualan promotor dan data stok dealer setiap bulan untuk mendukung pencapaian target sell-in dan sell-out.
 
