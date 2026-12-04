@@ -6,7 +6,7 @@ weight = 20
 
 # Bara Ramadhan
 **Marketing Specialist** | **Trade Marketing & Brand Activation**  
-Sukabumi | 0818-711-447 | hi@bara.asia | [in/baramadhans](https://linkedin.com/in/baramadhans)
+Sukabumi | `0818-711-447` | hi@bara.asia | [in/baramadhans](https://linkedin.com/in/baramadhans)
 
 ---
 
