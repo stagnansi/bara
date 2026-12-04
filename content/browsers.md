@@ -6,4 +6,4 @@ Browser-browser yang sempat saya temui saat menjelajah internet. Tidak ada penil
 
 Daftar ini akan terus berubah pelan-pelan seiring saya menemukan hal baru, jadi kabari saja kalau kamu punya temuan menarik untuk ditambahkan. Kalau ada temuan browser menarik, kirimkan saja lewat email ke [hi@bara.asia](mailto:hi@bara.asia).
 
-- Radian: [`radian.to`](https://radian.to)
+1. Radian: [`radian.to`](https://radian.to)
