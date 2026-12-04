@@ -6,7 +6,7 @@ weight = 20
 
 # Bara Ramadhan
 **Marketing Specialist | Trade Marketing & Brand Activation**  
-Sukabumi | 0818-711-447 | hi@bara.asia | [in/baramadhans](https://linkedin.com/in/baramadhans) | bara.asia
+Sukabumi | 0818-711-447 | hi@bara.asia | [in/baramadhans](https://linkedin.com/in/baramadhans)
 
 ## RINGKASAN
 Marketing Specialist dengan pengalaman lebih dari 8 tahun di industri Consumer Electronics, Home Appliances (HVAC), dan Telecommunications. Terbukti sukses mengelola eksekusi trade marketing, visual merchandising, manajemen inventaris material promosi (POSM/POP), serta aktivasi jaringan distribusi di 10 kota/kabupaten Jawa Barat dengan tingkat pencapaian KPI sebesar 91,2% dari 247 indikator operasional. Terampil mengoordinasikan peluncuran identitas merek baru, program display toko ritel, serta kegiatan B2B dealer & installer gathering untuk mendukung pencapaian target sell-in dan sell-out cabang.
