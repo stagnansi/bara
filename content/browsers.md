@@ -8,9 +8,11 @@ Browser temuan saya saat menjelajah internet. Punya rekomendasi lain? Kirim ke [
    [`ardia.dev`](https://ardia.dev)
 2. **Aside**\
    [`aside.com`](https://aside.com)
-3. **Helium**\
+3. **Ask**\
+   [`thisisask.com`](https://thisisask.com)
+5. **Helium**\
    [`helium.computer`](https://helium.computer)
-4. **Radian**\
+6. **Radian**\
    [`radian.to`](https://radian.to)
-5. **Zen**\
+7. **Zen**\
    [`zen-browser.app`](https://zen-browser.app)
