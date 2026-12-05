@@ -9,12 +9,12 @@ Browser temuan saya saat menjelajah internet. Punya rekomendasi lain? Kirim ke [
 2. **Aside**\
    [`aside.com`](https://aside.com)
 3. **Ask**\
-[`thisisask.com`(https://thisisask.com)
-4. **Aster**\
+   [`thisisask.com`](https://thisisask.com)
+5. **Aster**\
 [`aster.aryan.am`](http://aster.aryan.am)
-5. **Helium**\
+6. **Helium**\
    [`helium.computer`](https://helium.computer)
-6. **Radian**\
+7. **Radian**\
    [`radian.to`](https://radian.to)
-7. **Zen**\
+8. **Zen**\
    [`zen-browser.app`](https://zen-browser.app)
