@@ -14,17 +14,21 @@ Browser temuan saya saat menjelajah internet. Punya rekomendasi lain? Kirim ke [
    [`aster.aryan.am`](http://aster.aryan.am)
 5. **Aux**\
    [`withaux.com`](https://withaux.com)
-6. **Cra**\
+6. **Comet**\
+   [`perplexity.ai/comet`](https://perplexity.ai/comet)
+7. **Cra**\
    [`crabrowser.app`](https://crabrowser.app)
-7. **Helium**\
+8. **Dia**\
+   [`diabrowser.com`](https://diabrowser.com)
+9. **Helium**\
    [`helium.computer`](https://helium.computer)
-8. **Park Web**\
+10. **Park Web**\
    [`parkweb.co`](https://parkweb.co)
-9. **Phi**\
+11. **Phi**\
    [`phibrowser.com`](https://phibrowser.com)
-10. **Radian**\
+12. **Radian**\
    [`radian.to`](https://radian.to)
-11. **Yalqen**\
+13. **Yalqen**\
    [`yalqen.com`](https://yalqen.com)
-12. **Zen**\
+14. **Zen**\
    [`zen-browser.app`](https://zen-browser.app)
