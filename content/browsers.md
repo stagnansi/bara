@@ -22,5 +22,7 @@ Browser temuan saya saat menjelajah internet. Punya rekomendasi lain? Kirim ke [
    [`phibrowser.com`](https://phibrowser.com)
 9. **Radian**\
    [`radian.to`](https://radian.to)
-10. **Zen**\
+10. **Yalqen**\
+   [`yalqen.com`](https://yalqen.com)
+11. **Zen**\
    [`zen-browser.app`](https://zen-browser.app)
