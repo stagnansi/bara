@@ -10,11 +10,15 @@ Browser temuan saya saat menjelajah internet. Punya rekomendasi lain? Kirim ke [
    [`aside.com`](https://aside.com)
 3. **Ask**\
    [`thisisask.com`](https://thisisask.com)
-5. **Aster**\
-[`aster.aryan.am`](http://aster.aryan.am)
+4. **Aster**\
+   [`aster.aryan.am`](http://aster.aryan.am)
+5. **Aux**\
+   [`withaux.com`](https://withaux.com)
 6. **Helium**\
    [`helium.computer`](https://helium.computer)
-7. **Radian**\
+7. **Phi**\
+[`phibrowser.com`](https://phibrowser.com)
+8. **Radian**\
    [`radian.to`](https://radian.to)
-8. **Zen**\
+9. **Zen**\
    [`zen-browser.app`](https://zen-browser.app)
